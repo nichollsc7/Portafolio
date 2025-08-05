@@ -1,0 +1,327 @@
+.experience-section {
+  padding: 4rem 0;
+  /*background: rgba(255, 255, 255, 0.95);*/
+  backdrop-filter: blur(10px);
+  position: relative;
+  z-index: 5;
+}
+
+.experience-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /*background: linear-gradient(135deg, rgba(245, 247, 250, 0.95) 0%, rgba(195, 207, 226, 0.95) 100%);*/
+  z-index: -1;
+}
+
+.experience-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  position: relative;
+  z-index: 1;
+  color: white;
+}
+
+.experience-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: white;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.section-description {
+  text-align: center;
+  color: white;
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Experiencia actual destacada */
+.current-experience {
+  margin-bottom: 3rem;
+}
+
+.current-badge {
+  background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: inline-block;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+}
+
+.experience-card.current {
+  border: 3px solid #ff6b6b;
+  background: linear-gradient(135deg, rgba(255, 245, 245, 0.95), rgba(255, 232, 232, 0.95));
+  backdrop-filter: blur(10px);
+}
+
+/* Filtros de tipo de experiencia */
+.experience-filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #4a90e2;
+  background: rgba(255, 255, 255, 0.9);
+  color: #4a90e2;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+  backdrop-filter: blur(5px);
+}
+
+.filter-btn:hover {
+  background: #4a90e2;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(74, 144, 226, 0.3);
+}
+
+.filter-btn.active {
+  background: #4a90e2;
+  color: white;
+  box-shadow: 0 4px 15px rgba(74, 144, 226, 0.3);
+}
+
+/* Timeline de experiencias */
+.experiences-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.experience-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  border-left: 4px solid #4a90e2;
+  backdrop-filter: blur(10px);
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.experience-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.company-info {
+  text-align: center;
+  width: 100%;
+}
+
+.company-name {
+  font-size: 1.4rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.position {
+  font-size: 1.1rem;
+  color: #4a90e2;
+  margin-bottom: 0.25rem;
+  font-weight: 500;
+}
+
+.location {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.experience-dates {
+  position: absolute;
+  top: 0;
+  right: 0;
+  text-align: right;
+  min-width: 150px;
+}
+
+.date {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.duration {
+  display: block;
+  color: #666;
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+.experience-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+/* Tecnologías */
+.experience-technologies {
+  margin-bottom: 1.5rem;
+}
+
+.experience-technologies h4 {
+  color: #333;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.tech-tags {
+  display: flex;
+  justify-content: center;  
+  gap: 0.5rem;
+}
+
+.tech-tag {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Logros */
+.experience-achievements h4 {
+  color: #333;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.experience-achievements ul {
+  list-style: none;
+  padding: 0;
+}
+
+.experience-achievements li {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.experience-achievements li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #4a90e2;
+  font-weight: bold;
+}
+
+/* Estados de carga y error */
+.loading {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.error {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.2rem;
+  color: #ff6b6b;
+}
+
+.no-experiences {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .experience-section h2 {
+    font-size: 2rem;
+  }
+  
+  .experience-filters {
+    gap: 0.5rem;
+  }
+  
+  .filter-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+  
+  .experience-header {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .company-info {
+    text-align: center;
+  }
+  
+  .experience-dates {
+    position: static;
+    text-align: center;
+    margin-top: 1rem;
+  }
+  
+  .experience-card {
+    padding: 1.5rem;
+  }
+  
+  .company-name {
+    font-size: 1.2rem;
+  }
+  
+  .position {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .experience-section .container {
+    padding: 0 1rem;
+  }
+  
+  .experience-card {
+    padding: 1rem;
+  }
+  
+  .tech-tags {
+    gap: 0.25rem;
+  }
+  
+  .tech-tag {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.6rem;
+  }
+} 
